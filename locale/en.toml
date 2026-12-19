@@ -2,7 +2,7 @@
 "action.title.cluster" = "Search engine lookup"
 "action.title.track" = "Track cover art lookup"
 "manifest.description" = "Adds a right-click option on a cluster to look up album information using a search engine in a browser window."
-"manifest.long_description" = "This plugin adds a right-click option on a cluster, providing the ability to lookup the cluster using a search engine in a\nbrowser window. It also provides a right-click option on album and track items in the right-hand Album pane, allowing a\nsearch engine lookup for the cover art associated with the selected album or track.\n\nWhen you right-click on the cluster, album or track, the lookup option is found under the \"Plugins\" section of the context list.\n"
+"manifest.long_description" = "This plugin adds a right-click option on a cluster, providing the ability to lookup the cluster using a search engine in a\nbrowser window. It also provides a right-click option on album and track items in the right-hand Album pane, allowing a\nsearch engine lookup for the cover art associated with the selected album or track.\n\nWhen you right-click on the cluster, album or track, the lookup option is found under the \"Plugins\" section of the context list.\n\n\n<!--\nTranslators, please add a line after this comment to credit your translation such as:\n\n*Translated by {your name}*\n-->\n"
 "manifest.name" = "Search Engine Lookup"
 "message.cluster_error.text" = "There was a problem with the information provided for the cluster."
 "message.cluster_error.title" = "Lookup Error"
