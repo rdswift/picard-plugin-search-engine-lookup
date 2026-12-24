@@ -1,8 +1,8 @@
-uuid = "f1b9e97e-8077-4104-86a7-836a04ad9eac"
-name = "Search Engine Lookup"
-authors = ["Bob Swift"]
-description = "Adds a right-click option on a cluster to look up album information using a search engine in a browser window."
 api = ['3.0']
+authors = ["Bob Swift"]
+categories = ["other"]
+description = "Adds a right-click option on a cluster to look up album information using a search engine in a browser window."
+homepage = "https://picard-plugins-user-guides.readthedocs.io/en/latest/search_engine_lookup/user_guide.html"
 license = "GPL-2.0"
 license_url = "https://www.gnu.org/licenses/gpl-2.0.txt"
 long_description = """
@@ -12,18 +12,23 @@ search engine lookup for the cover art associated with the selected album or tra
 
 When you right-click on the cluster, album or track, the lookup option is found under the "Plugins" section of the context list.
 """
-categories = ["other"]
-homepage = "https://picard-plugins-user-guides.readthedocs.io/en/latest/search_engine_lookup/user_guide.html"
+name = "Search Engine Lookup"
 report_bugs_to = "https://github.com/rdswift/picard-plugin-search-engine-lookup/issues"
-
-[name_i18n]
-fr = "Recherche sur les moteurs de recherche"
-zh_CN = "搜索引擎查询"
+uuid = "f1b9e97e-8077-4104-86a7-836a04ad9eac"
+interfaces = ["qt-gui"]
 
 [description_i18n]
 fr = "Ajoute une option accessible par un clic droit sur un groupe permettant de rechercher des informations sur un album à l'aide d'un moteur de recherche dans une fenêtre de navigateur."
 zh_CN = "在聚类上添加右键选项，使用浏览器窗口中的搜索引擎查找专辑信息。"
+sr = "Додаје опцију у мени десног клика на скупину која претражује информације о албуму користећи механизам за претрагу у прозору интернет претраживача."
 
 [long_description_i18n]
-fr = "Ce plugin ajoute une option accessible par un clic droit sur un groupe, permettant de rechercher ce groupe à l'aide d'un moteur de recherche dans une fenêtre de navigateur. Il propose également une option accessible par un clic droit sur les albums et les morceaux dans le volet « Album » situé à droite, permettant de rechercher sur un moteur de recherche la pochette associée à l'album ou au morceau sélectionné.\n\nLorsque vous cliquez avec le bouton droit sur le groupe, l'album ou le morceau, l'option de recherche se trouve dans la section « Plugins » de la liste contextuelle."
+fr = "Ce plugin ajoute une option accessible par un clic droit sur un groupe, permettant de rechercher ce groupe à l'aide d'un moteur de recherche dans une fenêtre de navigateur. Il propose également une option accessible par un clic droit sur les albums et les morceaux dans le volet « Album » situé à droite, permettant de rechercher sur un moteur de recherche la pochette associée à l'album ou au morceau sélectionné.\n\nLorsque vous cliquez avec le bouton droit sur le groupe, l'album ou le morceau, l'option de recherche se trouve dans la section « Plugins » de la liste contextuelle.\n\n*Traduit à l'aide de DeepL*"
 zh_CN = "此插件在聚类上添加右键选项，提供使用浏览器窗口中的搜索引擎查找聚类的功能。它 还为右侧专辑窗格中的专辑和音轨项提供右键选项，允许查找与选定专辑或音轨相关的封面图。\n\n当你右键点击聚类、专辑或音轨时，查找选项在上下文列表的 \"插件\" 部分找到。"
+sr = "Овај додатак додаје опцију у мени десног клика на скупину која пружа могућност претраге скупине употребом  механизма за претрагу у прозору интернет претраживача. Такође додаје и опцију у мени десног клика на албум и ставке нумера у Албум панелу са десне стране, чиме се омогућава претрага омота придружених изабраном албуму или нумери механизмом за претрагу.\n\nКада извршите десни клик на скупину, албум или нумеру, опција претраге се налази у одељку „Додаци“ контекстног менија.\n\n*Превео Иван Пешић*"
+
+[name_i18n]
+fr = "Recherche sur les moteurs de recherche"
+zh_CN = "搜索引擎查询"
+sr = "Претрага механизмом за претрагу"
+
